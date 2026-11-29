@@ -1,7 +1,7 @@
 // Фиристодани Reels дарси 7 «3 хатои рӯзи аввал» ба Telegram: видео + конспект, муқова ҳамчун файл (тавсифи Instagram — бо `--ig`).
 // Калид ва канал танҳо аз муҳит: TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL. `--dry` — бе фиристодан.
 const fs = require('fs'), path = require('path');
-const R = path.join(__dirname, '..', 'reels', 'extra-01-3-xato');
+const R = path.join(__dirname, '..', 'reels', 'barnomasoz-az-sifr', 'extra-01-3-xato');
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHANNEL, DRY = process.argv.includes('--dry');
 const post = fs.readFileSync(path.join(__dirname, 'post-11-3-xato.html'), 'utf8').trim();
 const igCaption = fs.readFileSync(path.join(R, 'caption.txt'), 'utf8').trim();

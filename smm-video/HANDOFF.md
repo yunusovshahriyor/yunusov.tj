@@ -12,16 +12,16 @@
 
 | № | Тема | Папка | Статус |
 |---|---|---|---|
-| 1 | Тағйирёбанда (переменная, коробка `age = 25 → 26`) | `smm-video/reels/01-variable/` | Опубликован 26.10.2026, 36 лайков (лучший результат) |
-| 2 | Шарт: if / else (зонт/очки, `if (age >= 18)`, светофор, пароль, квиз `age = 15`) | `smm-video/reels/02-if-else/` | Опубликован 26.10.2026, 10 лайков / 1 коммент через ~17 ч |
-| 3 | Давр (loop) | `smm-video/reels/03-loop/` | Опубликован |
-| 4 | Рӯйхат (array) | `smm-video/reels/04-array/` | Опубликован 30.10.2026 |
+| 1 | Тағйирёбанда (переменная, коробка `age = 25 → 26`) | `smm-video/reels/barnomasoz-az-sifr/01-variable/` | Опубликован 26.10.2026, 36 лайков (лучший результат) |
+| 2 | Шарт: if / else (зонт/очки, `if (age >= 18)`, светофор, пароль, квиз `age = 15`) | `smm-video/reels/barnomasoz-az-sifr/02-if-else/` | Опубликован 26.10.2026, 10 лайков / 1 коммент через ~17 ч |
+| 3 | Давр (loop) | `smm-video/reels/barnomasoz-az-sifr/03-loop/` | Опубликован |
+| 4 | Рӯйхат (array) | `smm-video/reels/barnomasoz-az-sifr/04-array/` | Опубликован 30.10.2026 |
 | YT 1 | Тағйирёбанда, 5:47, 1920×1080 | `smm-video/youtube/01-variable/` | Готов, ждёт публикации |
 
 - Обложки: `cover.jpg` в папках роликов; подписи: `caption.txt` (коротко, 2–3 предложения + 5 хэштегов).
-- Промо к ролику 1: карусель `reels/01-variable/promo/carousel-1…5.jpg`, сторис `story-*.jpg`.
-- Квиз-сторис к ролику 2: `reels/02-if-else/promo/story-quiz.jpg` (ответ: «Ҳанӯз барвақт»; автор обещал раскрыть ответ «завтра»).
-- Пайплайн ролика 2 (точный тайминг слов): `reels/02-if-else/build/` — `sentences.py` → ElevenLabs with-timestamps → `prep_voice.py` → `build.py` → `audio.py` → `render.js`.
+- Промо к ролику 1: карусель `reels/barnomasoz-az-sifr/01-variable/promo/carousel-1…5.jpg`, сторис `story-*.jpg`.
+- Квиз-сторис к ролику 2: `reels/barnomasoz-az-sifr/02-if-else/promo/story-quiz.jpg` (ответ: «Ҳанӯз барвақт»; автор обещал раскрыть ответ «завтра»).
+- Пайплайн ролика 2 (точный тайминг слов): `reels/barnomasoz-az-sifr/02-if-else/build/` — `sentences.py` → ElevenLabs with-timestamps → `prep_voice.py` → `build.py` → `audio.py` → `render.js`.
 
 ## Голос (ElevenLabs, тариф Starter)
 - Ключ — в «Сетевых секретах» (заголовок `xi-api-key`, хост `api.elevenlabs.io`).

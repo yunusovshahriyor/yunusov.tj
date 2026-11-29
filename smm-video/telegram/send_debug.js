@@ -1,7 +1,7 @@
 // Фиристодани Reels дарси 8 «Хатогӣ ва дебаг» ба Telegram: видео + конспект, муқова ҳамчун файл (тавсифи Instagram — бо `--ig`).
 // Калид ва канал танҳо аз муҳит: TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL. `--dry` — бе фиристодан.
 const fs = require('fs'), path = require('path');
-const R = path.join(__dirname, '..', 'reels', '08-debug');
+const R = path.join(__dirname, '..', 'reels', 'barnomasoz-az-sifr', '08-debug');
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHANNEL, DRY = process.argv.includes('--dry');
 const post = fs.readFileSync(path.join(__dirname, 'post-15-debug.html'), 'utf8').trim();
 const igCaption = fs.readFileSync(path.join(R, 'caption.txt'), 'utf8').trim();

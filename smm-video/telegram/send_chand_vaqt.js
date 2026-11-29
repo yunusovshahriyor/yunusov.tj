@@ -1,7 +1,7 @@
 // Фиристодани Reels «Дар чанд вақт барномасоз шудан мумкин аст?» ба Telegram: видео + конспект, муқова ҳамчун файл, тавсифи Instagram.
 // Калид ва канал танҳо аз муҳит: TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL. `--dry` — бе фиристодан.
 const fs = require('fs'), path = require('path');
-const R = path.join(__dirname, '..', 'reels', 'extra-02-chand-vaqt');
+const R = path.join(__dirname, '..', 'reels', 'motivatsiya', 'extra-02-chand-vaqt');
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHANNEL, DRY = process.argv.includes('--dry');
 const post = fs.readFileSync(path.join(__dirname, 'post-12-chand-vaqt.html'), 'utf8').trim();
 const igCaption = fs.readFileSync(path.join(R, 'caption.txt'), 'utf8').trim();

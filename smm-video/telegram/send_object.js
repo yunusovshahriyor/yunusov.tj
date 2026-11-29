@@ -1,7 +1,7 @@
 // Фиристодани Reels дарси 6 «Объект» ба Telegram: видео + конспект, муқова ҳамчун файл, тавсифи Instagram.
 // Калид ва канал танҳо аз муҳит: TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL. `--dry` — бе фиристодан.
 const fs = require('fs'), path = require('path');
-const R = path.join(__dirname, '..', 'reels', '06-object');
+const R = path.join(__dirname, '..', 'reels', 'barnomasoz-az-sifr', '06-object');
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHANNEL, DRY = process.argv.includes('--dry');
 const post = fs.readFileSync(path.join(__dirname, 'post-10-object.html'), 'utf8').trim();
 const igCaption = fs.readFileSync(path.join(R, 'caption.txt'), 'utf8').trim();

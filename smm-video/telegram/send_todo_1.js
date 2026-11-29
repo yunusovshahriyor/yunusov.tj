@@ -1,7 +1,7 @@
 // Фиристодани Reels дарси 9 «To-Do: лоиҳа, қ.1» ба Telegram: видео + конспект, муқова ҳамчун файл, тавсифи Instagram.
 // Калид ва канал танҳо аз муҳит: TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL. `--dry` — бе фиристодан.
 const fs = require('fs'), path = require('path');
-const R = path.join(__dirname, '..', 'reels', '09-todo-1');
+const R = path.join(__dirname, '..', 'reels', 'barnomasoz-az-sifr', '09-todo-1');
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHANNEL, DRY = process.argv.includes('--dry');
 const post = fs.readFileSync(path.join(__dirname, 'post-13-todo-1.html'), 'utf8').trim();
 const igCaption = fs.readFileSync(path.join(R, 'caption.txt'), 'utf8').trim();
