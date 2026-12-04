@@ -133,3 +133,5 @@ animation:capin .05s linear var(--a) forwards,capout .05s linear var(--b) forwar
 .pop.pulse{animation:popin .45s cubic-bezier(.3,1.6,.5,1) var(--a) both,pulse 1.1s ease-in-out calc(var(--a) + .6s) infinite}
 .pill.pop.pulse{animation:popin .45s cubic-bezier(.3,1.6,.5,1) var(--a) both,pulse 1.1s ease-in-out calc(var(--a) + .6s) infinite}
 *{font-variant-ligatures:none}
+@keyframes wavyon{to{text-decoration-color:#F48771}}
+.pop.shake{animation:popin .45s cubic-bezier(.3,1.6,.5,1) var(--a) both,shake .4s linear var(--a) both}

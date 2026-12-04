@@ -1,7 +1,7 @@
-BUG = '<span class="k">let</span> <span class="p">a</span> = <span class="n">5</span> <span class="k">let</span> <span class="p">b</span> = <span class="n">3</span>;'
-BUG_RAW = 'let a = 5 let b = 3;'
-FIX = '<span class="k">let</span> <span class="p">a</span> = <span class="n">5</span><span style="color:var(--ok);font-weight:900">;</span> <span class="k">let</span> <span class="p">b</span> = <span class="n">3</span>;'
-LOG = '<span class="f">console</span>.<span class="f">log</span>(<span class="p">a</span> + <span class="p">b</span>);'
+BUG = '<span class="k">let</span> <span class="p">a</span> = <span class="n">5</span> <span class="k">let</span> <span class="p">b</span> = <span class="n">3</span>'
+BUG_RAW = 'let a = 5 let b = 3'
+FIX = '<span class="k">let</span> <span class="p">a</span> = <span class="n">5</span><span style="color:var(--ok);font-weight:900">;</span> <span class="k">let</span> <span class="p">b</span> = <span class="n">3</span>'
+LOG = '<span class="f">console</span>.<span class="f">log</span>(<span class="p">a</span> + <span class="p">b</span>)'
 def clock(top, a, txt, emo="⏰"):
     return f'<div class="pill pop shake" style="--a:{a:.2f}s;top:{top}px;font:900 34px var(--mono);padding:10px 28px;background:var(--panel);border:3px solid var(--purple);color:var(--white)"><span class="emo">{emo}</span> {txt}</div>'
 import random
@@ -41,7 +41,7 @@ flash(P2['start']); sfx("hit", P2['start'], 1.0)
 # ===== B: 9:00 (T0..T2) =====
 t_run = T[1] - 0.2
 scene(T[0] - 0.1, T[2] - 0.1, f'''{clock(130, T[0], "9:00")}
-{ide(230, T[0] + 0.3, "app.js", code_ln(TYP(T[0] + 0.7, 1.3, BUG, BUG_RAW), 26) + code_ln(LOG, 26), term([tline(t_run, 'node app.js', 'SyntaxError: Unexpected identifier', False, 0.5)]))}
+{ide(230, T[0] + 0.3, "app.js", code_ln(TYP(T[0] + 0.7, 1.3, BUG, BUG_RAW), 26) + code_ln(LOG, 26), term([tline(t_run, 'node app.js', '', False, 0.1), f'<div class="ln" style="height:22px;opacity:0;animation:fadein .1s {f(t_run + 0.3)} both;color:var(--text)">let a = 5 let b = 3</div><div class="ln" style="height:22px;opacity:0;animation:fadein .1s {f(t_run + 0.5)} both;color:var(--err);font-weight:900">          ^^^</div><div class="ln" style="height:22px;opacity:0;animation:fadein .1s {f(t_run + 0.7)} both;color:var(--err);font-weight:800">SyntaxError: Unexpected identifier</div>']))}
 <div class="fl" style="--a:{T[1] + 0.3:.2f}s;left:225px;top:470px;font-size:80px">😤</div>
 <div class="slam shake" style="--a:{T[1] + 0.1:.2f}s;top:580px;font-size:36px;color:var(--err)">КОР НАМЕКУНАД</div>''')
 sfx("hit", T[0], 0.7); sfx("pop", T[0] + 0.3, 0.6); sfx("click", t_run, 0.8); flash(T[1] + 0.5); sfx("hit", T[1] + 0.5, 1.0)
@@ -55,13 +55,17 @@ scene(T[2] - 0.1, T[5] - 0.1, f'''{clock(130, T[2], "10:00")}
 <div class="pill acc2 pop" style="--a:{t_g:.2f}s;top:600px;font-size:20px">Google</div>''')
 sfx("hit", T[2], 0.7); flash(T[2] + 0.2); sfx("hit", T[2] + 0.2, 0.8); sfx("pop", t_q, 0.8); sfx("pop", t_g, 0.7)
 
-# ===== D: 11:00 (T5..T7) =====
-t_sc = Wp(SN[5], 'вергул') if False else [w for w in SN[5]['words'] if norm(w['w']).startswith('вергул')][0]['t0']
-scene(T[5] - 0.1, T[6] - 0.1, f'''{clock(120, T[5], "11:00")}
-{ide(210, T[5] + 0.2, "app.js", code_ln(BUG, 26) + code_ln(LOG, 26))}
-<div class="fl" style="--a:{[w for w in SN[5]['words'] if norm(w['w']).startswith('нуқтаву')][0]['t0']:.2f}s;left:140px;top:215px;font-size:36px;color:var(--err)">↓</div>
-<div class="pill err pop shake" style="--a:{t_sc:.2f}s;top:360px;font:900 56px var(--mono);padding:8px 40px">;</div>''')
-sfx("hit", T[5], 0.7); sfx("pop", T[5] + 0.2, 0.6); sfx("hit", t_sc, 0.9)
+# ===== D: 11:00 (T5..T6) =====
+t_sc = [w for w in SN[5]['words'] if norm(w['w']).startswith('вергул')][0]['t0']
+t_nq = [w for w in SN[5]['words'] if norm(w['w']).startswith('нуқтаву')][0]['t0']
+BIG = '<span style="font-size:21px"><span class="k">let</span> <span class="p">a</span> = <span class="n">5</span><span style="display:inline-block;width:13px;height:30px;vertical-align:middle;background:rgba(244,135,113,.45);border-bottom:3px solid var(--err);opacity:0;animation:fadein .2s {tn} both"></span><span style="text-decoration:underline wavy var(--err);text-underline-offset:5px;text-decoration-color:transparent;animation:wavyon .2s {tn} forwards" class="k">let</span> <span class="p">b</span> = <span class="n">3</span></span>'.replace('{tn}', f(t_nq))
+BIG2 = '<span style="font-size:21px"><span class="f">console</span>.<span class="f">log</span>(<span class="p">a</span> + <span class="p">b</span>)</span>'
+scene(T[5] - 0.1, T[6] - 0.1, f'''{clock(110, T[5], "11:00")}
+{ide(190, T[5] + 0.2, "app.js", code_ln(BIG, 38) + code_ln(BIG2, 38))}
+<div class="fl" style="--a:{t_nq:.2f}s;left:122px;top:340px;font-size:44px;color:var(--err)">↑</div>
+<div class="pill err pop shake" style="--a:{t_nq + 0.2:.2f}s;top:400px;font-size:22px;padding:10px 24px">тут «;» нест!</div>
+<div class="pill acc2 pop shake" style="--a:{t_sc:.2f}s;top:480px;font:900 64px var(--mono);padding:8px 44px;color:#1E1E1E">;</div>''')
+sfx("hit", T[5], 0.7); sfx("pop", T[5] + 0.2, 0.6); sfx("hit", t_nq, 0.9); sfx("pop", t_sc, 0.9)
 # фикс: перерисовываем IDE после исправления
 scene(T[6] - 0.1, T[7] - 0.1, f'''{clock(120, T[6], "11:00")}
 {ide(210, T[6], "app.js", code_ln(FIX, 26) + code_ln(LOG, 26), term([tline(T[6] + 0.2, 'node app.js', '8 ✓', True, 0.5)]))}
