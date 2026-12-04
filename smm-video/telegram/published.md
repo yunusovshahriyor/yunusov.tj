@@ -27,3 +27,4 @@
 | 2026-11-25 | 2058–2059 | Quiz: дарси 9 (To-Do) — 2058 баннер, 2059 quiz (`tasks.length, tasks[0].done` — ҷавоб: 3 true) | `post-18-quiz-todo.json`, `quiz-todo-banner.jpg`, `send_quiz.js` |
 | 2026-11-27 | 2061–2063 | Reels 13: Зеҳни сунъӣ (видео + конспект `post-19-ai.html`, муқова файл, тавсифи Instagram дар `<pre>`) | `../reels/barnomasoz-az-sifr/13-ai/reel-ai.mp4`, `send_ai.js` |
 | 2026-12-01 | 2067–2069 | Reels QR-код: чӣ тавр кор мекунад (2067 — видео + конспект `post-20-qr.html`; 2068 — муқова файл; 2069 — тавсифи Instagram дар `<pre>`) | `../reels/motivatsiya/extra-05-qr-kod/reel-qr.mp4`, `send_qr.js` |
+| 2026-12-04 | 2072–2074 | Reels Тасаввур ва воқеият (2072 — видео + конспект `post-21-tv.html`; 2073 — муқова файл; 2074 — тавсифи Instagram дар `<pre>`) | `../reels/motivatsiya/extra-06-tasavvur-voqeiyat/reel-tv.mp4`, `send_tv.js` |
